@@ -1,0 +1,578 @@
+[
+  {
+    "id": "SKELETAL-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Eye_orbit_anatomy_anterior2.jpg",
+    "author": "Patrick J. Lynch, medical illustrator",
+    "attribution": "Patrick J. Lynch, medical illustrator",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": "SKELETAL-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Illustration_human_vertebral_column,_skull,_pelvic_bone,_scapula.jpg",
+    "author": "Bobjgalindo",
+    "attribution": "Own work",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "SKELETAL-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_skull_at_human_anatomy_museum_(Pisa_university).jpg",
+    "author": "Federigo Federighi",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "SKELETAL-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_Skull_Anatomy.jpg",
+    "author": "Lokeshmanikanta 22",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "SKELETAL-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_skull_front_details_numbered.svg",
+    "author": "LadyofHats Mariana Ruiz Villarreal",
+    "attribution": "made it myself",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "SKELETAL-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_skull_front_suturas_numbered.svg",
+    "author": "LadyofHats Mariana Ruiz Villarreal",
+    "attribution": "made it myself",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "SKELETAL-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_skull_front_bones_numbered.svg",
+    "author": "LadyofHats Mariana Ruiz Villarreal",
+    "attribution": "made it myself",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "SKELETAL-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Human_Skull_01.jpg",
+    "author": "Edeh Sophia",
+    "attribution": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "MUSCULAR-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bougle,_Human_muscular_system,_anterior-ca.svg",
+    "author": "Jmarchn",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "MUSCULAR-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Muscular_system.svg",
+    "author": "Termininja",
+    "attribution": "Pectoralis major.png Tibial anterior.png",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "MUSCULAR-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:EB1911_-_Muscular_System_-_Fig_6.png",
+    "author": "Encyclopædia Britannica",
+    "attribution": "https://en.wikisource.org/wiki/Page%3AEB1911_-_Volume_19.djvu/70",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "MUSCULAR-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1105_Anterior_View_of_Muscles_High-Res.png",
+    "author": "OpenStax",
+    "attribution": "https://cnx.org/contents/FPtK1zmh@8.25:fEI3C8Ot@10/Preface",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "MUSCULAR-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Muscles;_anterior_view;_unlabeled.png",
+    "author": "OpenStax",
+    "attribution": "File:1105_Anterior_and_Posterior_Views_of_Muscles.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "MUSCULAR-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bougle,_Human_muscular_system,_posterior-ca.svg",
+    "author": "Jmarchn",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "MUSCULAR-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Muscles;_posterior_view;_unlabeled.png",
+    "author": "OpenStax",
+    "attribution": "File:1105_Anterior_and_Posterior_Views_of_Muscles.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "MUSCULAR-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Muscle_posterior_labeled-ar.png",
+    "author": "Mikael Häggström . When using this image in external works, it may be cited as: Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.008 . ISSN 2002-4436 . Public Domain . or By Mikael Häggström, used with permission. Derivative: نادين",
+    "attribution": "Derivative from this file",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "NERVOUS-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Brain_Anatomy_Striatum.png",
+    "author": "BruceBlaus",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "NERVOUS-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Brain_Anatomy_(Sagittal)_ku.png",
+    "author": "BruceBlaus",
+    "attribution": "File:Brain_Anatomy_(Sagittal).png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "NERVOUS-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Skull_brain_human_normal.svg",
+    "author": "Patrick J. Lynch, medical illustrator",
+    "attribution": "Patrick J. Lynch, medical illustrator",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": "NERVOUS-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Brain_Anatomy_(Sagittal).png",
+    "author": "BruceBlaus",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "NERVOUS-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:NIA_human_brain_drawing.jpg",
+    "author": "National Institute for Aging, a branch of NIH. As a work created by a US government employee, this is in the public domain",
+    "attribution": "http://www.nia.nih.gov/sites/default/files/nia-ad-image02_large.jpg",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "NERVOUS-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_brain_midsagittal_cut.JPG",
+    "author": "John A Beal, PhD Dep't. of Cellular Biology & Anatomy, Louisiana State University Health Sciences Center Shreveport",
+    "attribution": "http://www.healcentral.org/healapp/showMetadata?metadataId=40566 ( Internet Archive of file description page )",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": "NERVOUS-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Brain_Anatomy_-_Mid-Fore-HindBrain.png",
+    "author": "BruceBlaus",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "NERVOUS-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_brain_frontal_(coronal)_section.JPG",
+    "author": "John A Beal, PhD Dep't. of Cellular Biology & Anatomy, Louisiana State University Health Sciences Center Shreveport",
+    "attribution": "http://www.healcentral.org/healapp/showMetadata?metadataId=40566 ( Internet Archive of file description page )",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": "CARDIOVASCULAR-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg",
+    "author": "LadyofHats , Mariana Ruiz Villarreal",
+    "attribution": "Did myself based in the information and diagrams found in: \"gray's anatomy\" thirty sixth edition by Williams & Warwick. \"Sobotta Atlas der Anatomie des menschen\" volume 1 and 2 18.Auflage by Urban & Schwarzenberg \"Atlas fotografico de anatomia del cuerpo humano\" 3a edicion by Yokochi, Rohen & Weinreb multiple websites included: [1] , [2] , [3] , [4] , [5] , [6] , and others.",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "CARDIOVASCULAR-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:202410_Coronary_arteries_posterior_view.svg",
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "attribution": "https://doi.org/10.7875/togopic.2024.243",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:202410_Coronary_arteries_anterior_view.svg",
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "attribution": "https://doi.org/10.7875/togopic.2024.242",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Coronary_arteries_ta.svg",
+    "author": "Original: Patrick J. Lynch, medical illustrator Vector: Fred the Oyster adaption and further labeling: Mikael Häggström Translate Drsrisenthil",
+    "attribution": "This file was derived from: Coronary arteries.svg :",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Right_coronary_artery.png",
+    "author": "xranatomy.com",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Coronary_arteries_flow.png",
+    "author": "Doyouseewhy7",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Coronary_arteries-fi.png",
+    "author": "Coronary_arteries.png: *Coronary.pdf: Patrick J. Lynch, medical illustrator derivative work: Fred the Oyster (talk) adaption and further labeling: Mikael Häggström derivative work: Isjoona",
+    "attribution": "File:Coronary_arteries.png",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "CARDIOVASCULAR-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Coronary_arteries-HE.png",
+    "author": "Coronary.pdf: Patrick J. Lynch, medical illustrator derivative work: Fred the Oyster (talk) adaption and further labeling: Mikael Häggström",
+    "attribution": "File:Coronary_arteries.svg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "LYMPHATIC-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_immune_cells-driven_multiple_sclerosis_pathology.jpg",
+    "author": "Zong B, Yu F, Zhang X, Zhao W, Li S and Li L",
+    "attribution": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1260663/full",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "LYMPHATIC-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_the_effect_of_exercise_on_immune_cells_in_multiple_sclerosis.jpg",
+    "author": "Zong B, Yu F, Zhang X, Zhao W, Li S and Li L",
+    "attribution": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1260663/full",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "LYMPHATIC-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Immune_Cells_Development.png",
+    "author": "Immcarle151",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "LYMPHATIC-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Immune_cells_in_the_fracture_healing_process.jpg",
+    "author": "Hofman.martijn",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "LYMPHATIC-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Innate_Immune_cells_-_ru.svg",
+    "author": "The National Institute of Allergy and Infectious Diseases (NIAID)",
+    "attribution": "File:Innate Immune cells.jpg",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "LYMPHATIC-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Innate_Immune_cells_ku.svg",
+    "author": "Fred the Oyster i The source code of this SVG is valid . This vector image was created with Adobe Illustrator by v.",
+    "attribution": "File:Innate_Immune_cells.svg",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "LYMPHATIC-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Innate_Immune_cells.jpg",
+    "author": "Template drawing and caption text from \"The Immune System\", any modifcations, made by myself are released into the public domain.",
+    "attribution": "The Immune System (pdf)",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "LYMPHATIC-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Innate_Immune_cells.svg",
+    "author": "Fred the Oyster i The source code of this SVG is valid . This vector image was created with Adobe Illustrator by v.",
+    "attribution": "File:Innate Immune cells.jpg",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "RESPIRATORY-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Respiratory_system_-_Trachea_and_bronchi_--_Smart-Servier.png",
+    "author": "Laboratoires Servier",
+    "attribution": "This file was made available with support from the Helpdesk at the Content Partnerships Hub . The Helpdesk provides hands-on support to community members working with content partnerships. Smart Servier website : Respiratory system",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "RESPIRATORY-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zatiki_bronkioak_zuzenduta.png",
+    "author": "Gpd2002",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zatiki_bronkioak.png",
+    "author": "Gpd2002",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:201701_Trachea_and_Bronchial_tree.svg",
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "attribution": "https://doi.org/10.7875/togopic.2017.1",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:201704_Trachea_from_behind.svg",
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "attribution": "https://doi.org/10.7875/togopic.2017.14",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Croupus_exudation_lining_the_larynx,_trachea_and_bronchi_Wellcome_L0061526.jpg",
+    "author": "Godart, Thomas",
+    "attribution": "https://www.calmview.co.uk/BartsHealth/CalmView/Record.aspx?src=CalmView.Catalog&id=SBHB%2fMU%2f14%2f10%2f10&pos=1",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2308a_The_Trachea_esp.jpg",
+    "author": "OpenStax",
+    "attribution": "Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2308a_The_Trachea.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "RESPIRATORY-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Blausen_0865_TracheaAnatomy-es.png",
+    "author": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 . de la traducción: Ortisa",
+    "attribution": "Commons: File:Blausen 0865 TracheaAnatomy.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "DIGESTIVE-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2424_Exocrine_and_Endocrine_Pancreas.jpg",
+    "author": "OpenStax College",
+    "attribution": "Anatomy & Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/ , Jun 19, 2013.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "DIGESTIVE-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2424_Exocrine_and_Endocrine_Pancreas-it.jpg",
+    "author": "OpenStax College",
+    "attribution": "Anatomy & Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/ , Jun 19, 2013.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "DIGESTIVE-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2424_Exocrine_and_Endocrine_Pancreas(1)-es.png",
+    "author": "OpenStax College",
+    "attribution": "Coomos File:2424 Exocrine and Endocrine Pancreas.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "DIGESTIVE-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2424_Exocrine_and_Endocrine_Pancreas-ar.jpg",
+    "author": "Original: OpenStax College Derivative: علاء",
+    "attribution": "Derivative from File:2424 Exocrine and Endocrine Pancreas.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "DIGESTIVE-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_Pancreas_(NIH_BioArt_239).png",
+    "author": "Courtesy of NIAID Ryan Kissinger",
+    "attribution": "Human Pancreas",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  {
+    "id": "DIGESTIVE-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2424_Exocrine_and_Endocrine_Pancreas_FR.jpg",
+    "author": "File:2424 Exocrine and Endocrine Pancreas.jpg : OpenStax College derivative work: Chandres",
+    "attribution": "This file was derived from: 2424 Exocrine and Endocrine Pancreas.jpg :",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "DIGESTIVE-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pancreas_az.gif",
+    "author": "MrArifnajafov",
+    "attribution": "The image i made myself using adobe ilustrator using this images as source: [1]",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "DIGESTIVE-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_The_pancreas.jpg",
+    "author": "The original uploader was Sunshineconnelly at English Wikibooks .",
+    "attribution": "Transferred from en.wikibooks to Commons by Adrignola using CommonsHelper .",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "URINARY-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ureters_and_hyp_ogastric_vessels.png",
+    "author": "Wagaw",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "URINARY-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ureter_Engstellen.png",
+    "author": "Enterpriese E",
+    "attribution": "Urinary system",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "URINARY-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ureter_Verlauf.png",
+    "author": "Enterpriese E",
+    "attribution": "Uritynary system",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "URINARY-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lito_Ureter_1min.jpg",
+    "author": "SCiardullo",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "URINARY-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lito_Ureter_30min.jpg",
+    "author": "SCiardullo",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "URINARY-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lito_Ureter_PostMicc.jpg",
+    "author": "SCiardullo",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "URINARY-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lito_Ureter_15min.jpg",
+    "author": "SCiardullo",
+    "attribution": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "URINARY-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Duplicated_ureter_ta.svg",
+    "author": "translated by Info-farmer",
+    "attribution": "File:Duplicated ureter.svg by User:Madhero88",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0001",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Skin_Glandes_-_FR.svg",
+    "author": "Glafoululle des Alpes",
+    "attribution": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0002",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:407_Sebaceous_Glands.jpg",
+    "author": "OpenStax College",
+    "attribution": "Anatomy & Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/ , Jun 19, 2013.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0003",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:407_Sebaceous_Glands_esp.jpg",
+    "author": "OpenStax College",
+    "attribution": "WIKIMEDIA COMMONS File:407 Sebaceous Glands.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0004",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dermoscopy_of_sebaceous_hyperplasia.jpg",
+    "author": "Toshitsugu Sato, Masaru Tanaka",
+    "attribution": "(2014). \"Linear sebaceous hyperplasia on the chest\". Dermatology Practical & Conceptual . DOI : 10.5826/dpc.0401a16 . ISSN 21609381 . \"This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\"",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0005",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_sebaceous_hyperplasia.jpg",
+    "author": "Toshitsugu Sato, Masaru Tanaka",
+    "attribution": "(2014). \"Linear sebaceous hyperplasia on the chest\". Dermatology Practical & Conceptual . DOI : 10.5826/dpc.0401a16 . ISSN 21609381 . \"This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\"",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0006",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:High_dynamic_range_dermoscopy_of_sebaceous_hyperplasia.jpg",
+    "author": "Toshitsugu Sato, Masaru Tanaka",
+    "attribution": "(2014). \"Linear sebaceous hyperplasia on the chest\". Dermatology Practical & Conceptual . DOI : 10.5826/dpc.0401a16 . ISSN 21609381 . \"This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\"",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0007",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Skin_Glandes_-_es.svg",
+    "author": "Glafoululle des Alpes de las modificaciones Senda12341",
+    "attribution": "Commons File:Skin Glandes - FR.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "INTEGUMENTARY-0008",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Photography_of_sebaceous_hyperplasia.jpg",
+    "author": "Toshitsugu Sato, Masaru Tanaka",
+    "attribution": "(2014). \"Linear sebaceous hyperplasia on the chest\". Dermatology Practical & Conceptual . DOI : 10.5826/dpc.0401a16 . ISSN 21609381 . \"This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\"",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  }
+]

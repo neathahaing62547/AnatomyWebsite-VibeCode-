@@ -1,0 +1,17 @@
+{
+  "remaining": {
+    "skeletal": 0,
+    "muscular": 0,
+    "nervous": 0,
+    "endocrine": 8,
+    "cardiovascular": 0,
+    "lymphatic": 0,
+    "respiratory": 0,
+    "digestive": 0,
+    "urinary": 0,
+    "reproductive": 8,
+    "integumentary": 0
+  },
+  "searchExhausted": [],
+  "downloadErrors": {}
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "system": "skeletal",
+    "file": "skeletal.json",
+    "count": 8
+  },
+  {
+    "system": "muscular",
+    "file": "muscular.json",
+    "count": 8
+  },
+  {
+    "system": "nervous",
+    "file": "nervous.json",
+    "count": 8
+  },
+  {
+    "system": "endocrine",
+    "file": "endocrine.json",
+    "count": 0
+  },
+  {
+    "system": "cardiovascular",
+    "file": "cardiovascular.json",
+    "count": 8
+  },
+  {
+    "system": "lymphatic",
+    "file": "lymphatic.json",
+    "count": 8
+  },
+  {
+    "system": "respiratory",
+    "file": "respiratory.json",
+    "count": 8
+  },
+  {
+    "system": "digestive",
+    "file": "digestive.json",
+    "count": 8
+  },
+  {
+    "system": "urinary",
+    "file": "urinary.json",
+    "count": 8
+  },
+  {
+    "system": "reproductive",
+    "file": "reproductive.json",
+    "count": 0
+  },
+  {
+    "system": "integumentary",
+    "file": "integumentary.json",
+    "count": 8
+  }
+]

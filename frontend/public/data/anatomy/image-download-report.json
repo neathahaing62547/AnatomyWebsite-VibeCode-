@@ -1,0 +1,210 @@
+{
+  "discovered": 103,
+  "downloaded": 72,
+  "technicallyValidated": 72,
+  "humanVerified": 0,
+  "rejected": 31,
+  "withVerifiedAnnotations": 0,
+  "rejectedForMissingLicense": 0,
+  "remaining": {
+    "skeletal": 0,
+    "muscular": 0,
+    "nervous": 0,
+    "endocrine": 8,
+    "cardiovascular": 0,
+    "lymphatic": 0,
+    "respiratory": 0,
+    "digestive": 0,
+    "urinary": 0,
+    "reproductive": 8,
+    "integumentary": 0
+  },
+  "rejections": [
+    {
+      "title": "File:Human Skull;The anatomy, physiology and pathology of the human teeth(1844).jpg",
+      "system": "skeletal",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_Skull;The_anatomy,_physiology_and_pathology_of_the_human_teeth(1844).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565496968).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565496968).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565521758).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565521758).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14748529211).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14748529211).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14749831764).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14749831764).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14564985720).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14564985720).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14751858352).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14751858352).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565487589).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565487589).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565210347).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565210347).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14748529891).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14748529891).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14749312854).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14749312854).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14772005403).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14772005403).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565452470).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565452470).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14748983231).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14748983231).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14771520363).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14771520363).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14728686836).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14728686836).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565710437).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565710437).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14749334514).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14749334514).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565014998).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565014998).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565458250).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565458250).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565507208).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565507208).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14749805754).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14749805754).jpg"
+    },
+    {
+      "title": "File:The myology of the raven (Corvus corax sinuatus.) A guide to the study of the muscular system in birds (1890) (14565231487).jpg",
+      "system": "muscular",
+      "reason": "license not accepted: No restrictions",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_myology_of_the_raven_(Corvus_corax_sinuatus.)_A_guide_to_the_study_of_the_muscular_system_in_birds_(1890)_(14565231487).jpg"
+    },
+    {
+      "title": "File:Robert Hooper, The morbid anatomy of the human brain. Wellcome L0014110.jpg",
+      "system": "nervous",
+      "reason": "attribution missing",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Robert_Hooper,_The_morbid_anatomy_of_the_human_brain._Wellcome_L0014110.jpg"
+    },
+    {
+      "title": "File:Human brain inferior view.JPG",
+      "system": "nervous",
+      "reason": "low resolution",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Human_brain_inferior_view.JPG"
+    },
+    {
+      "title": "File:The trachea (windpipe) and bronchi. Engraving after G. de La Wellcome V0007944.jpg",
+      "system": "respiratory",
+      "reason": "attribution missing",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_trachea_(windpipe)_and_bronchi._Engraving_after_G._de_La_Wellcome_V0007944.jpg"
+    },
+    {
+      "title": "File:Trachea (transparent).png",
+      "system": "respiratory",
+      "reason": "low resolution",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Trachea_(transparent).png"
+    },
+    {
+      "title": "File:Trachea Wellcome V0007744.jpg",
+      "system": "respiratory",
+      "reason": "attribution missing",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Trachea_Wellcome_V0007744.jpg"
+    },
+    {
+      "title": "File:Trachea, 17th century Wellcome L0007977.jpg",
+      "system": "respiratory",
+      "reason": "attribution missing",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Trachea,_17th_century_Wellcome_L0007977.jpg"
+    },
+    {
+      "title": "File:Bronchi (PSF).jpg",
+      "system": "respiratory",
+      "reason": "low resolution",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bronchi_(PSF).jpg"
+    },
+    {
+      "title": "File:Pancreas az.jpg",
+      "system": "digestive",
+      "reason": "low resolution",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pancreas_az.jpg"
+    }
+  ]
+}

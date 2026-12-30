@@ -1,0 +1,1031 @@
+[
+  {
+    "structureId": "ankle_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "ankle_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "elbow_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "elbow_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hip_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hip_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "knee_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "knee_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shoulder_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shoulder_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "wrist_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "wrist_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "abdominal_muscles",
+    "imageId": "muscular-abdomen-muscle",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "back_muscles_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "back_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "calf_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "calf_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "chest_muscles_l",
+    "imageId": "muscular-ecorche-model-showing-chest-muscles-wellcome-l0007908",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "chest_muscles_r",
+    "imageId": "muscular-ecorche-model-showing-chest-muscles-wellcome-l0007908",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "deltoid_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "deltoid_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "diaphragm",
+    "imageId": "muscular-diaphragme",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "foot_muscles_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "foot_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "forearm_muscles_l",
+    "imageId": "muscular-avant-bras",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "forearm_muscles_r",
+    "imageId": "muscular-avant-bras",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "gluteal_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "gluteal_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hamstrings_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hamstrings_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hand_muscles_l",
+    "imageId": "muscular-1121-intrinsic-muscles-of-the-hand",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "hand_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "iliopsoas_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "iliopsoas_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "adductors_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "adductors_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "intercostals_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "intercostals_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "neck_muscles_l",
+    "imageId": "muscular-bell-heads-with-neck-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "neck_muscles_r",
+    "imageId": "muscular-bell-heads-with-neck-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "pelvic_floor",
+    "imageId": "urinary-anatomytool-male-and-female-urinary-tract-english",
+    "systemId": "urinary",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "quadriceps_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "quadriceps_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "rotator_cuff_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "rotator_cuff_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shin_muscles_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shin_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shoulder_muscles_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "shoulder_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "trapezius_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "trapezius_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "upper_arm_muscles_l",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "upper_arm_muscles_r",
+    "imageId": "muscular-1105-anterior-and-posterior-views-of-muscles",
+    "systemId": "muscular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "cranial_nerves",
+    "imageId": "nervous-nervous-system-psf",
+    "systemId": "nervous",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "spinal_cord",
+    "imageId": "nervous-central-nervous-system",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "adrenal_l",
+    "imageId": "endocrine-adrenal-gland-detail-english",
+    "systemId": "endocrine",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "adrenal_r",
+    "imageId": "endocrine-adrenal-gland-detail-english",
+    "systemId": "endocrine",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "appendix",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "brain",
+    "imageId": "collector-nervous-0004",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "brainstem",
+    "imageId": "nervous-anatomy-human-brainstem",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "breast_l",
+    "imageId": "reproductive-male-and-female-anatomy",
+    "systemId": "reproductive",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "breast_r",
+    "imageId": "reproductive-male-and-female-anatomy",
+    "systemId": "reproductive",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "bronchi",
+    "imageId": "collector-respiratory-0004",
+    "systemId": "respiratory",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "cerebellum",
+    "imageId": "collector-nervous-0007",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "esophagus",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "eye_l",
+    "imageId": "nervous-eye-orbit-anterior",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "eye_r",
+    "imageId": "nervous-eye-orbit-anterior",
+    "systemId": "nervous",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "fallopian_tubes",
+    "imageId": "reproductive-female-anatomy-frontal",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "gallbladder",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "heart",
+    "imageId": "cardiovascular-human-heart-blood-flow",
+    "systemId": "cardiovascular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "kidney_l",
+    "imageId": "urinary-kidney-nephron",
+    "systemId": "urinary",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "kidney_r",
+    "imageId": "urinary-kidney-nephron",
+    "systemId": "urinary",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "colon",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "larynx",
+    "imageId": "respiratory-respiratory-system-complete-numbered",
+    "systemId": "respiratory",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "liver",
+    "imageId": "digestive-glisson-liver",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "lung_l",
+    "imageId": "respiratory-the-human-lungs",
+    "systemId": "respiratory",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "lung_r",
+    "imageId": "respiratory-the-human-lungs",
+    "systemId": "respiratory",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "reproductive",
+    "imageId": "reproductive-illu-repdt-male",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "ovary_l",
+    "imageId": "reproductive-female-anatomy-frontal",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "ovary_r",
+    "imageId": "reproductive-female-anatomy-frontal",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "pancreas",
+    "imageId": "collector-digestive-0005",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "pharynx",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "pituitary",
+    "imageId": "endocrine-endocrine-glands",
+    "systemId": "endocrine",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "prostate",
+    "imageId": "reproductive-male-internal-reproductive-organs",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "salivary_glands",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "small_intestine",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "spleen",
+    "imageId": "lymphatic-anatomy-of-the-lymphatic-system",
+    "systemId": "lymphatic",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "stomach",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "thymus",
+    "imageId": "lymphatic-anatomy-of-the-lymphatic-system",
+    "systemId": "lymphatic",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "tongue",
+    "imageId": "digestive-digestive-system-diagram-numbered",
+    "systemId": "digestive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "trachea",
+    "imageId": "collector-respiratory-0004",
+    "systemId": "respiratory",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "ureter_l",
+    "imageId": "urinary-gray1120-ureters",
+    "systemId": "urinary",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "ureter_r",
+    "imageId": "urinary-gray1120-ureters",
+    "systemId": "urinary",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "bladder",
+    "imageId": "urinary-bladder-psf",
+    "systemId": "urinary",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "uterus",
+    "imageId": "reproductive-female-anatomy-frontal",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "vagina",
+    "imageId": "reproductive-female-anatomy-frontal",
+    "systemId": "reproductive",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "spine_cervical",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "clavicle_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "clavicle_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "foot_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "foot_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "forearm_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "forearm_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hand_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "hand_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "mandible",
+    "imageId": "collector-skeletal-0007",
+    "systemId": "skeletal",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "patella_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "patella_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "spine_lumbar",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "pelvis",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "ribs_l",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "ribs_r",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "lower_leg_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "lower_leg_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "scapula_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "scapula_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "skull",
+    "imageId": "collector-skeletal-0004",
+    "systemId": "skeletal",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "sternum",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "teeth",
+    "imageId": "collector-skeletal-0007",
+    "systemId": "skeletal",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "femur_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "femur_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "spine_thoracic",
+    "imageId": "skeletal-thoracic-cage-with-spine-anatomy",
+    "systemId": "skeletal",
+    "mappingLevel": "multi-structure-reference",
+    "note": ""
+  },
+  {
+    "structureId": "humerus_l",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "humerus_r",
+    "imageId": "skeletal-human-skeleton-front-numbered",
+    "systemId": "skeletal",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "skin",
+    "imageId": "integumentary-anatomy-the-skin-nci-visuals-online",
+    "systemId": "integumentary",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "aorta",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_abdomen",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_thorax",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_head",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_arm_l",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_leg_l",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_pelvis",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_arm_r",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "arteries_leg_r",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "carotid_l",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "carotid_r",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "coronary_arteries",
+    "imageId": "collector-cardiovascular-0003",
+    "systemId": "cardiovascular",
+    "mappingLevel": "structure-specific",
+    "note": ""
+  },
+  {
+    "structureId": "vena_cava_inferior",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "pulmonary_vessels",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "vena_cava_superior",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_abdomen",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_thorax",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_arm_l",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_leg_l",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_pelvis",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_arm_r",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  },
+  {
+    "structureId": "veins_leg_r",
+    "imageId": "cardiovascular-human-circulatory-system",
+    "systemId": "cardiovascular",
+    "mappingLevel": "system-overview",
+    "note": "System overview reference; the selected 3D mesh marks this structure’s exact position."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "blender_object_name": "abducens-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "abducens-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "amygdala.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "amygdala.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "basal-ganglia.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "basal-ganglia.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebellum.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebellum",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebellum.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebral-white-matter.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebral-white-matter",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "cerebral-white-matter.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "eye.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "eye.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "facial-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "facial-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "frontal-lobe.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "frontal-lobe.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "glossopharyngeal-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "glossopharyngeal-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "hippocampus.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "hippocampus.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "hypoglossal-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "hypoglossal-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "hypothalamus",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "insula.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "insula.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "lacrimal-apparatus.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "lacrimal-apparatus.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "limbic-lobe.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "limbic-lobe.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "medulla-oblongata.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "medulla-oblongata.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "midbrain.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "midbrain.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "occipital-lobe.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "occipital-lobe.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "oculomotor-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "oculomotor-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "olfactory-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "olfactory-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "optic-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "optic-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "parietal-lobe.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "parietal-lobe.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "pons.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "pons.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "temporal-lobe.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "temporal-lobe.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "thalamus.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "thalamus.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "trigeminal-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "trigeminal-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "trochlear-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "trochlear-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "vestibulocochlear-nerve.l",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "vestibulocochlear-nerve",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "vestibulocochlear-nerve.r",
+    "glb_model_path": "/landing/models/nervous-head.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "axillary-nerve.l",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "axillary-nerve.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "intercostal-nerves.l",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "intercostal-nerves.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "minor-nerves-thorax.l",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "minor-nerves-thorax.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "spinal-nerve-roots.l",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "spinal-nerve-roots.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "sympathetic-trunk.l",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "sympathetic-trunk.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "vagus-nerve.r",
+    "glb_model_path": "/landing/models/nervous-thorax.glb",
+    "system": "nervous",
+    "category": "Nervous System & Sense Organs"
+  },
+  {
+    "blender_object_name": "adrenal-gland.l",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "adrenal-gland.r",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "duodenum",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "gallbladder",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "kidney.l",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "kidney.r",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "omentum",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "pancreas",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "small-intestine",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "ureter.l",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "ureter.r",
+    "glb_model_path": "/landing/models/organs-abdomen.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "bronchi",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "liver",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "lungs",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "oesophagus",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "stomach",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "trachea",
+    "glb_model_path": "/landing/models/organs-thorax.glb",
+    "system": "visceral",
+    "category": "Visceral Systems"
+  },
+  {
+    "blender_object_name": "aorta",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "axillary-artery.l",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "axillary-artery.r",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "azygos-vein",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "brachiocephalic-veins",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "cardiac-veins",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "coeliac-trunk",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "coronary-arteries",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "heart-valves",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "heart",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "hepatic-veins",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "minor-vessels-thorax.l",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "minor-vessels-thorax",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "minor-vessels-thorax.r",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "pulmonary-arteries",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "pulmonary-veins",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "subclavian-arteries",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "subclavian-veins",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  },
+  {
+    "blender_object_name": "superior-vena-cava",
+    "glb_model_path": "/landing/models/vascular-thorax.glb",
+    "system": "cardiovascular",
+    "category": "Cardiovascular System"
+  }
+]

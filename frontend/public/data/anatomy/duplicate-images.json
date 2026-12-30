@@ -1,0 +1,35 @@
+{
+  "exact": [],
+  "possible": [
+    {
+      "id": "LYMPHATIC-0008",
+      "similarTo": [
+        "LYMPHATIC-0006"
+      ]
+    },
+    {
+      "id": "RESPIRATORY-0003",
+      "similarTo": [
+        "RESPIRATORY-0002"
+      ]
+    },
+    {
+      "id": "INTEGUMENTARY-0003",
+      "similarTo": [
+        "INTEGUMENTARY-0002"
+      ]
+    },
+    {
+      "id": "INTEGUMENTARY-0006",
+      "similarTo": [
+        "INTEGUMENTARY-0004"
+      ]
+    },
+    {
+      "id": "INTEGUMENTARY-0007",
+      "similarTo": [
+        "INTEGUMENTARY-0001"
+      ]
+    }
+  ]
+}
