@@ -2,13 +2,8 @@
 import { computed, nextTick, onActivated, onBeforeUnmount, onDeactivated, onMounted, ref, watch } from 'vue'
 import { storeToRefs } from 'pinia'
 import { useAuthStore } from '../stores/auth.js'
-import AnatomyPositionViewer from './AnatomyPositionViewer.vue'
-import { anatomyByKey, anatomyStructures } from './openAnatomyCatalog.js'
 import { useAnatomyImageLibraryStore } from '../stores/anatomyImageLibrary.js'
-import {
-  anatomyImageForStructure, anatomyImageSystems as systems,
-  anatomyStructureMappingsForImage,
-} from '../data/anatomyImageCatalog.js'
+import { anatomyImageSystems as systems } from '../data/anatomyImageCatalog.js'
 
 const props = defineProps({
   language: { type: String, default: 'en' },
@@ -18,16 +13,12 @@ const library = useAnatomyImageLibraryStore()
 const auth = useAuthStore()
 const {
   images, searchQuery, loadingImages, hasMoreImages, totalImageCount,
-  openedImageId, zoom, focusedStructureId, focusedByUser, isolated,
+  openedImageId,
 } = storeToRefs(library)
 const imageErrors = ref(new Set())
 const activeSystemId = ref('')
 const alphabetical = ref(false)
 const compactList = ref(false)
-const modelSex = ref('male')
-const modelAvailableStructureIds = ref([])
-const modelLoadStatus = ref('loading')
-const viewport = ref(null)
 const loadMoreSentinel = ref(null)
 let searchTimer
 let loadMoreObserver
@@ -52,26 +43,12 @@ const orderedImages = computed(() => alphabetical.value
   ? [...visibleImages.value].sort((a, b) => a.title.localeCompare(b.title, props.language))
   : visibleImages.value)
 const currentIndex = computed(() => visibleImages.value.findIndex((image) => image.imageId === openedImageId.value))
-const imageStructureMappings = computed(() => activeImage.value ? anatomyStructureMappingsForImage(activeImage.value.imageId) : [])
-const mappedStructureIds = computed(() => imageStructureMappings.value.map((mapping) => mapping.structureId).filter((key) => Boolean(anatomyByKey[key])))
-const availableMappedStructureIds = computed(() => mappedStructureIds.value.filter((key) => modelAvailableStructureIds.value.includes(key)))
-const highlightedStructureIds = computed(() => focusedByUser.value && modelAvailableStructureIds.value.includes(focusedStructureId.value) ? [focusedStructureId.value] : availableMappedStructureIds.value)
-const allStructureIds = anatomyStructures.map((structure) => structure.key)
-const activeMappingLevel = computed(() => imageStructureMappings.value[0]?.mappingLevel ?? '')
-const focusedStructure = computed(() => anatomyByKey[focusedStructureId.value] ?? null)
 
 const copy = computed(() => ({
-  title: 'Anatomy image library',
-  allImages: props.language === 'fr' ? 'Toutes les images anatomiques' : 'All anatomy images',
-  systems: props.language === 'fr' ? 'Systèmes du corps' : 'Body systems',
   search: props.language === 'fr' ? 'Rechercher les images d’anatomie' : 'Search anatomy images',
   searchPlaceholder: props.language === 'fr' ? 'Nom, vue ou description…' : 'Search by name, view, or description…',
-  source: props.language === 'fr' ? 'Source' : 'Source',
-  creator: props.language === 'fr' ? 'Auteur' : 'Creator',
-  license: props.language === 'fr' ? 'Licence' : 'License',
-  previous: props.language === 'fr' ? 'Image précédente' : 'Previous image',
-  next: props.language === 'fr' ? 'Image suivante' : 'Next image',
   close: props.language === 'fr' ? 'Fermer' : 'Close viewer',
+  download: props.language === 'fr' ? 'Télécharger' : 'Download',
   loading: props.language === 'fr' ? 'Chargement des images…' : 'Loading images…',
   noResults: props.language === 'fr' ? 'Aucune image ne correspond à cette recherche.' : 'No images match this search.',
 }))
@@ -99,56 +76,20 @@ function resumeInfiniteScrollAfterUserScroll() {
   getScrollContainer().removeEventListener('scroll', resumeInfiniteScrollAfterUserScroll)
   observeLoadMore()
 }
-function openImage(image, preferredStructureId = '') {
+function openImage(image) {
   openedImageId.value = image.imageId
-  zoom.value = 1
-  isolated.value = false
-  const mappedIds = anatomyStructureMappingsForImage(image.imageId).map((mapping) => mapping.structureId)
-  focusedStructureId.value = preferredStructureId || image.focusStructureId || (mappedIds.length === 1 ? mappedIds[0] : '')
-  focusedByUser.value = Boolean(preferredStructureId)
 }
 function closeImage() {
   openedImageId.value = ''
-  zoom.value = 1
-  isolated.value = false
-  focusedStructureId.value = ''
-  focusedByUser.value = false
 }
 function stepImage(amount) {
   if (!visibleImages.value.length) return
   const index = (currentIndex.value + amount + visibleImages.value.length) % visibleImages.value.length
   openImage(visibleImages.value[index])
 }
-function setZoom(amount) { zoom.value = Math.max(0.5, Math.min(4, Number((zoom.value + amount).toFixed(2)))) }
 function markImageError(image) { imageErrors.value = new Set([...imageErrors.value, image.imageId]) }
-function focusMappedStructure(key) {
-  focusedStructureId.value = key
-  focusedByUser.value = true
-}
-function selectStructurePhoto(key) {
-  const image = anatomyImageForStructure(key)
-  if (!image) return
-  searchQuery.value = ''
-  if (!images.value.some((item) => item.imageId === image.imageId)) images.value = [image, ...images.value]
-  isolated.value = false
-  if (openedImageId.value === image.imageId) focusMappedStructure(key)
-  else openImage(image, key)
-}
-function onModelStatus(status) {
-  modelLoadStatus.value = status
-  if (status === 'loading') {
-    modelAvailableStructureIds.value = []
-    isolated.value = false
-  }
-}
-function onModelLoaded(structureIds) {
-  modelAvailableStructureIds.value = structureIds
-  modelLoadStatus.value = 'ready'
-}
-async function toggleFullscreen() {
-  if (!viewport.value) return
-  if (document.fullscreenElement) await document.exitFullscreen()
-  else await viewport.value.requestFullscreen?.()
+function downloadFileName(image) {
+  return image.imagePath.split('/').pop() || image.imageId
 }
 function onKeydown(event) {
   if (!activeImage.value || event.target instanceof HTMLInputElement) return
@@ -294,133 +235,19 @@ onMounted(observeLoadMore)
 
     <Teleport to="body">
       <div v-if="activeImage" class="anatomy-image-viewer-backdrop" @click.self="closeImage">
-        <section ref="viewport" class="anatomy-image-viewer" role="dialog" aria-modal="true"
-          :aria-label="activeImage.title">
-          <header class="image-viewer-header">
-            <div>
-              <span>{{ systemName(activeImage.systemId) }} system · {{ currentIndex + 1 }} / {{ visibleImages.length
-                }}</span>
-              <h2>{{ activeImage.title }}</h2>
-            </div>
-            <button class="viewer-close" :aria-label="copy.close" @click="closeImage">×</button>
-          </header>
-
-          <div class="anatomy-image-viewer-body">
-            <section class="image-detail-left" aria-label="Image and anatomy explanation">
-              <div class="anatomy-image-stage">
-                <img :src="activeImage.imagePath" :alt="activeImage.description"
-                  :style="{ transform: `scale(${zoom})` }" @error="markImageError(activeImage)">
-              </div>
-              <div class="anatomy-image-explanation">
-                <div class="detail-section">
-                  <h3>Description</h3>
-                  <p>{{ activeImage.description }}</p>
-                </div>
-                <div v-if="activeImage.function" class="detail-section">
-                  <h3>Function</h3>
-                  <p>{{ activeImage.function }}</p>
-                </div>
-                <div v-if="activeImage.location" class="detail-section">
-                  <h3>Anatomical location</h3>
-                  <p>{{ activeImage.location }}</p>
-                </div>
-                <div v-if="activeImage.relatedStructureIds?.length" class="detail-section">
-                  <h3>Related structures</h3>
-                  <div class="related-structure-list"><span v-for="key in activeImage.relatedStructureIds" :key="key">{{
-                    anatomyByKey[key]?.label ?? key }}</span></div>
-                </div>
-                <div class="detail-section">
-                  <h3>Image annotations</h3>
-                  <ol v-if="activeImage.annotations?.length" class="annotation-list">
-                    <li v-for="annotation in activeImage.annotations" :key="annotation.id"><strong>{{ annotation.label
-                        }}</strong><span>{{ annotation.description }}</span></li>
-                  </ol>
-                  <p v-else class="annotation-note">No verified label coordinates are attached to this image, so no
-                    arrows or hotspots are drawn.</p>
-                </div>
-                <div class="detail-section">
-                  <h3>Image source</h3>
-                  <dl class="image-source-list">
-                    <dt>{{ copy.source }}</dt>
-                    <dd><a v-if="activeImage.sourceUrl" :href="activeImage.sourceUrl" target="_blank"
-                        rel="noreferrer">{{ activeImage.sourceWebsite }}</a><span v-else>{{ activeImage.sourceWebsite
-                        }}</span></dd>
-                    <dt>{{ copy.creator }}</dt>
-                    <dd>{{ activeImage.attribution }}</dd>
-                    <dt>{{ copy.license }}</dt>
-                    <dd><a :href="activeImage.licenseUrl" target="_blank" rel="noreferrer">{{ activeImage.license }}</a>
-                    </dd>
-                  </dl>
-                </div>
-                <div v-if="activeImage.referenceSources?.length" class="detail-section">
-                  <h3>Medical reference</h3>
-                  <a v-for="source in activeImage.referenceSources" :key="source.url" :href="source.url" target="_blank"
-                    rel="noreferrer">{{ source.title }}</a>
-                </div>
-              </div>
-            </section>
-
-            <section class="image-detail-right" aria-label="3D position in the body">
-              <div class="position-heading">
-                <div><span class="position-kicker">YOUR LOCAL MODEL</span>
-                  <h3>Position in the body</h3>
-                </div>
-                <div class="model-sex-toggle" aria-label="Choose model">
-                  <button :class="{ active: modelSex === 'male' }" @click="modelSex = 'male'">Male</button>
-                  <button :class="{ active: modelSex === 'female' }" @click="modelSex = 'female'">Female</button>
-                </div>
-                <span v-if="modelLoadStatus === 'loading'" class="mapping-badge">Loading model</span>
-                <span v-else-if="availableMappedStructureIds.length" class="mapping-badge">{{ activeMappingLevel ===
-                  'system-overview' ? `System overview · ${availableMappedStructureIds.length} parts` :
-                  `${availableMappedStructureIds.length} mapped structures` }}</span>
-                <span v-else class="mapping-badge mapping-badge-unmapped">Choose a structure</span>
-              </div>
-              <AnatomyPositionViewer class="position-model" :model-url="`/models/anatomy/anatomy-${modelSex}.glb`"
-                :structure-ids="mappedStructureIds" :highlight-ids="highlightedStructureIds"
-                :interactive-ids="allStructureIds" :focus-id="focusedStructureId" :isolated="isolated"
-                :ghost-unrelated="availableMappedStructureIds.length > 0" @select="selectStructurePhoto"
-                @status="onModelStatus" @loaded="onModelLoaded" />
-              <template v-if="modelLoadStatus === 'ready' && availableMappedStructureIds.length">
-                <div class="position-controls">
-                  <button :class="{ active: isolated }" @click="isolated = true">Isolate highlighted parts</button>
-                  <button :class="{ active: !isolated }" @click="isolated = false">Restore full body</button>
-                </div>
-                <div class="mapped-structure-panel">
-                  <span class="mapped-structure-label">Mapped structures</span>
-                  <div class="mapped-structure-list">
-                    <button v-for="key in availableMappedStructureIds" :key="key"
-                      :class="{ active: focusedStructureId === key }" @click="focusMappedStructure(key)">{{
-                      anatomyByKey[key].label }}</button>
-                  </div>
-                  <p v-if="focusedStructure">Focused: {{ focusedStructure.label }}</p>
-                  <p v-if="activeMappingLevel === 'system-overview'">This is a system overview. Select a mesh to focus
-                    its exact position in the model.</p>
-                  <p v-else>Click any visible model part to open its matching reference photo.</p>
-                  <p v-if="activeImage.mappingNote" class="mapping-note">{{ activeImage.mappingNote }}</p>
-                </div>
-              </template>
-              <div v-else-if="modelLoadStatus === 'ready' && mappedStructureIds.length"
-                class="unmapped-position unmapped-instructions">
-                <h3>This mapping is not in the {{ modelSex }} model</h3>
-                <p>Switch model type to view and select these structures.</p>
-              </div>
-              <div v-else-if="modelLoadStatus === 'ready'" class="unmapped-position unmapped-instructions">
-                <h3>Select a structure in the 3D model</h3>
-                <p>Click a mesh to open its matching gallery photo. The image and selected position update together.</p>
-              </div>
-            </section>
+        <section class="anatomy-image-viewer" role="dialog" aria-modal="true" :aria-label="activeImage.title">
+          <img class="image-viewer-image" :src="activeImage.imagePath" :alt="activeImage.description"
+            @error="markImageError(activeImage)">
+          <div class="image-viewer-actions">
+            <a class="viewer-download" :href="activeImage.imagePath" :download="downloadFileName(activeImage)"
+              :aria-label="`${copy.download} ${activeImage.title}`">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" />
+              </svg>
+              <span>{{ copy.download }}</span>
+            </a>
+            <button class="viewer-close" type="button" :aria-label="copy.close" @click="closeImage">×</button>
           </div>
-
-          <footer class="image-viewer-footer">
-            <button :aria-label="copy.previous" @click="stepImage(-1)">‹ Previous</button>
-            <span class="footer-spacer"></span>
-            <button aria-label="Zoom out" @click="setZoom(-0.25)">−</button>
-            <button aria-label="Zoom in" @click="setZoom(0.25)">+</button>
-            <button aria-label="Reset image zoom" @click="zoom = 1">1:1</button>
-            <button aria-label="Fullscreen" @click="toggleFullscreen">⛶</button>
-            <span class="footer-spacer"></span>
-            <button :aria-label="copy.next" @click="stepImage(1)">Next ›</button>
-          </footer>
         </section>
       </div>
     </Teleport>
@@ -705,46 +532,57 @@ onMounted(observeLoadMore)
 }
 
 .anatomy-image-viewer {
+  position: relative;
   display: flex;
-  width: min(1500px, 98vw);
-  height: min(930px, 96vh);
-  flex-direction: column;
-  overflow: hidden;
+  max-width: 96vw;
+  max-height: 92vh;
+  padding: 52px 14px 14px;
   border: 1px solid #d4dce7;
   border-radius: 16px;
   background: #f7f9fc;
-  color: #253b57;
   box-shadow: 0 28px 90px #07111d80
 }
 
-.image-viewer-header {
+.image-viewer-image {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92vh - 68px);
+  object-fit: contain
+}
+
+.image-viewer-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
   display: flex;
-  flex: none;
   align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  padding: 14px 20px;
-  border-bottom: 1px solid #e0e6ed;
-  background: #fff
+  gap: 8px
 }
 
-.image-viewer-header>div {
-  min-width: 0
+.viewer-download {
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  border: 1px solid #dce4ed;
+  border-radius: 9px;
+  background: #f7f9fc;
+  color: #52677f;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer
 }
 
-.image-viewer-header span {
-  color: #6280a1;
-  font-size: 10px;
-  font-weight: 750
-}
-
-.image-viewer-header h2 {
-  overflow: hidden;
-  margin: 3px 0 0;
-  font-size: 18px;
-  font-weight: 850;
-  text-overflow: ellipsis;
-  white-space: nowrap
+.viewer-download svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round
 }
 
 .viewer-close {
@@ -760,313 +598,17 @@ onMounted(observeLoadMore)
   cursor: pointer
 }
 
-.anatomy-image-viewer-body {
-  display: grid;
-  min-height: 0;
-  flex: 1;
-  grid-template-columns: minmax(0, 1.03fr) minmax(0, .97fr)
-}
-
-.image-detail-left {
-  display: flex;
-  min-height: 0;
-  flex-direction: column;
-  overflow: auto;
-  border-right: 1px solid #e0e6ed;
-  background: #fff
-}
-
-.anatomy-image-stage {
-  display: grid;
-  min-height: 250px;
-  height: 42%;
-  flex: none;
-  place-items: center;
-  overflow: auto;
-  background: #e8edf3
-}
-
-.anatomy-image-stage img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  transition: transform .18s ease
-}
-
-.anatomy-image-explanation {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  padding: 18px 21px 24px
-}
-
-.detail-section h3 {
-  margin: 0 0 7px;
-  color: #334b68;
-  font-size: 12px;
-  font-weight: 850
-}
-
-.detail-section p {
-  margin: 0;
-  color: #596d86;
-  font-size: 12px;
-  line-height: 1.6
-}
-
-.annotation-note {
-  padding: 9px 10px;
-  border: 1px dashed #d8e1eb;
-  border-radius: 8px;
-  background: #f8fafc;
-  color: #718198 !important;
-  font-size: 10px !important
-}
-
-.annotation-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin: 0;
-  padding-left: 19px;
-  color: #455b76;
-  font-size: 11px
-}
-
-.annotation-list li span {
-  display: block;
-  margin-top: 3px;
-  line-height: 1.45
-}
-
-.related-structure-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px
-}
-
-.related-structure-list span {
-  padding: 5px 8px;
-  border: 1px solid #dce5ef;
-  border-radius: 999px;
-  background: #f6f9fc;
-  color: #4d637d;
-  font-size: 10px
-}
-
-.image-source-list {
-  display: grid;
-  grid-template-columns: 74px minmax(0, 1fr);
-  gap: 7px 9px;
-  margin: 0;
-  font-size: 10px;
-  line-height: 1.45
-}
-
-.image-source-list dt {
-  color: #7b8ca1;
-  font-weight: 800
-}
-
-.image-source-list dd {
-  overflow-wrap: anywhere;
-  margin: 0;
-  color: #455b76
-}
-
-.detail-section a {
-  color: #2567b5
-}
-
-.image-detail-right {
-  display: flex;
-  min-width: 0;
-  min-height: 0;
-  flex-direction: column;
-  gap: 10px;
-  padding: 14px;
-  background: #f5f8fb
-}
-
-.position-heading {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px
-}
-
-.position-heading h3 {
-  margin: 2px 0 0;
-  color: #2c4562;
-  font-size: 15px;
-  font-weight: 850
-}
-
-.position-kicker {
-  color: #6e86a1;
-  font-size: 9px;
-  font-weight: 850;
-  letter-spacing: .12em
-}
-
-.mapping-badge {
-  padding: 5px 8px;
-  border: 1px solid #b9d3ef;
-  border-radius: 999px;
-  background: #e9f3ff;
-  color: #2a65a3;
-  font-size: 9px;
-  font-weight: 800
-}
-
-.position-model {
-  min-height: 250px;
-  flex: 1
-}
-
-.position-controls {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 7px
-}
-
-.position-controls button,
-.mapped-structure-list button {
-  min-height: 34px;
-  padding: 7px 9px;
-  border: 1px solid #d4dfeb;
-  border-radius: 8px;
-  background: #fff;
-  color: #425a76;
-  font-size: 10px;
-  font-weight: 750;
-  cursor: pointer
-}
-
-.position-controls button.active,
-.mapped-structure-list button.active {
-  border-color: #4384d3;
-  background: #e8f2ff;
-  color: #245e9f
-}
-
-.mapped-structure-panel {
-  padding: 10px;
-  border: 1px solid #dce5ef;
-  border-radius: 10px;
-  background: #fff
-}
-
-.mapped-structure-label {
-  display: block;
-  margin-bottom: 7px;
-  color: #70839a;
-  font-size: 9px;
-  font-weight: 850;
-  text-transform: uppercase;
-  letter-spacing: .06em
-}
-
-.mapped-structure-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px
-}
-
-.mapped-structure-list button {
-  min-height: 30px;
-  padding: 6px 8px
-}
-
-.mapped-structure-panel p {
-  margin: 7px 0 0;
-  color: #718198;
-  font-size: 9px;
-  line-height: 1.45
-}
-
-.unmapped-position {
-  display: flex;
-  min-height: 0;
-  flex: 1;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  padding: 22px;
-  border: 1px dashed #cad7e5;
-  border-radius: 12px;
-  background: #f9fbfd;
-  text-align: center
-}
-
-.unmapped-icon {
-  display: grid;
-  width: 54px;
-  height: 54px;
-  place-items: center;
-  border: 1px solid #c6d9ed;
-  border-radius: 16px;
-  background: #e9f3ff;
-  color: #326ca7;
-  font-size: 16px;
-  font-weight: 900
-}
-
-.unmapped-position h3 {
-  margin: 14px 0 6px;
-  color: #334b68;
-  font-size: 15px
-}
-
-.unmapped-position p {
-  max-width: 330px;
-  margin: 0;
-  color: #718198;
-  font-size: 11px;
-  line-height: 1.55
-}
-
-.image-viewer-footer {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  padding: 9px 14px;
-  border-top: 1px solid #e0e6ed;
-  background: #fff
-}
-
-.image-viewer-footer button {
-  min-width: 36px;
-  height: 34px;
-  padding: 0 10px;
-  border: 1px solid #dce4ed;
-  border-radius: 8px;
-  background: #f8fafc;
-  color: #425d7c;
-  font-size: 12px;
-  font-weight: 750;
-  cursor: pointer
-}
-
-.image-viewer-footer button:hover,
+.viewer-download:hover,
 .viewer-close:hover {
   border-color: #9cb8d7;
   background: #edf4fc
-}
-
-.footer-spacer {
-  flex: 1
 }
 
 html[data-theme="dark"] .anatomy-image-library {
   color: #dce6f1
 }
 
-html[data-theme="dark"] .image-library-heading h2,
-html[data-theme="dark"] .position-heading h3 {
+html[data-theme="dark"] .image-library-heading h2 {
   color: #e1eaf5
 }
 
@@ -1120,7 +662,7 @@ html[data-theme="dark"] .image-card-description {
 }
 
 html[data-theme="dark"] .image-card-open,
-html[data-theme="dark"] .image-viewer-footer button,
+html[data-theme="dark"] .viewer-download,
 html[data-theme="dark"] .viewer-close {
   border-color: #40546a;
   background: #202c3a;
@@ -1133,78 +675,9 @@ html[data-theme="dark"] .anatomy-image-viewer {
   color: #e1eaf5
 }
 
-html[data-theme="dark"] .image-viewer-header,
-html[data-theme="dark"] .image-viewer-footer,
-html[data-theme="dark"] .image-detail-left {
-  border-color: #354456;
-  background: #17212d
-}
-
-html[data-theme="dark"] .image-viewer-header h2,
-html[data-theme="dark"] .detail-section h3,
-html[data-theme="dark"] .unmapped-position h3 {
-  color: #e1eaf5
-}
-
-html[data-theme="dark"] .image-viewer-header span,
-html[data-theme="dark"] .detail-section p,
-html[data-theme="dark"] .image-source-list dd {
-  color: #b9c6d5
-}
-
-html[data-theme="dark"] .anatomy-image-stage {
-  background: #111923
-}
-
-html[data-theme="dark"] .image-detail-right {
-  background: #111923
-}
-
-html[data-theme="dark"] .annotation-note,
-html[data-theme="dark"] .mapped-structure-panel,
-html[data-theme="dark"] .unmapped-position,
-html[data-theme="dark"] .position-controls button,
-html[data-theme="dark"] .mapped-structure-list button {
-  border-color: #344456;
-  background: #1c2835;
-  color: #dce6f1
-}
-
-html[data-theme="dark"] .mapped-structure-list button.active,
-html[data-theme="dark"] .position-controls button.active {
-  border-color: #5688df;
-  background: #29425c;
-  color: #d8eaff
-}
-
-html[data-theme="dark"] .mapped-structure-label,
-html[data-theme="dark"] .mapped-structure-panel p,
-html[data-theme="dark"] .annotation-note {
-  color: #aebdd0 !important
-}
-
-html[data-theme="dark"] .related-structure-list span {
-  border-color: #344456;
-  background: #202c3a;
-  color: #c4d1df
-}
-
-html[data-theme="dark"] .detail-section a {
-  color: #9dc8ff
-}
-
 @media(max-width:1050px) {
   .anatomy-image-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr))
-  }
-
-  .anatomy-image-viewer {
-    width: 98vw;
-    height: 96vh
-  }
-
-  .anatomy-image-viewer-body {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
   }
 }
 
@@ -1219,40 +692,8 @@ html[data-theme="dark"] .detail-section a {
   }
 
   .anatomy-image-viewer {
-    width: 100%;
-    height: 98vh;
+    max-width: 100%;
     border-radius: 12px
-  }
-
-  .anatomy-image-viewer-body {
-    grid-template-columns: 1fr;
-    grid-template-rows: minmax(520px, 1fr) minmax(430px, .9fr);
-    overflow: auto
-  }
-
-  .image-detail-left {
-    border-right: 0;
-    border-bottom: 1px solid #e0e6ed
-  }
-
-  .anatomy-image-stage {
-    height: 300px;
-    min-height: 230px
-  }
-
-  .image-detail-right {
-    min-height: 420px
-  }
-
-  .image-viewer-footer {
-    gap: 4px;
-    padding: 7px
-  }
-
-  .image-viewer-footer button {
-    min-width: 32px;
-    padding: 0 7px;
-    font-size: 10px
   }
 }
 
@@ -1276,27 +717,6 @@ html[data-theme="dark"] .detail-section a {
   .image-library-search {
     max-width: none
   }
-
-  .anatomy-image-viewer-body {
-    grid-template-rows: minmax(500px, 1fr) minmax(420px, .9fr)
-  }
-
-  .image-detail-right {
-    padding: 10px
-  }
-
-  .image-viewer-footer .footer-spacer {
-    display: none
-  }
-
-  .image-viewer-footer {
-    flex-wrap: wrap
-  }
-
-  .image-viewer-footer button:first-child,
-  .image-viewer-footer button:last-child {
-    flex: 1
-  }
 }
 
 .card-system-tag {
@@ -1304,97 +724,10 @@ html[data-theme="dark"] .detail-section a {
   font-weight: 850
 }
 
-.model-sex-toggle {
-  display: flex;
-  flex: none;
-  gap: 3px;
-  padding: 3px;
-  border: 1px solid #d8e2ed;
-  border-radius: 9px;
-  background: #fff
-}
-
-.model-sex-toggle button {
-  padding: 5px 8px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: #60758e;
-  font-size: 9px;
-  font-weight: 800;
-  cursor: pointer
-}
-
-.model-sex-toggle button.active {
-  background: #3978e9;
-  color: #fff
-}
-
-.mapping-badge-unmapped {
-  border-color: #d7e0ea;
-  background: #fff;
-  color: #637890
-}
-
-.mapping-note {
-  padding: 7px 8px;
-  border-left: 2px solid #b58129;
-  background: #fff8e6;
-  color: #73531c !important
-}
-
 html[data-theme="dark"] .card-system-tag {
   color: #9dc8ff
 }
 
-html[data-theme="dark"] .model-sex-toggle {
-  border-color: #40546a;
-  background: #1c2835
-}
-
-html[data-theme="dark"] .model-sex-toggle button {
-  color: #c5d2e0
-}
-
-html[data-theme="dark"] .model-sex-toggle button.active {
-  background: #3978e9;
-  color: #fff
-}
-
-html[data-theme="dark"] .mapping-badge-unmapped {
-  border-color: #40546a;
-  background: #202c3a;
-  color: #c5d2e0
-}
-
-html[data-theme="dark"] .mapping-note {
-  border-color: #c9a355;
-  background: #392f1d;
-  color: #e4c889 !important
-}
-
-.image-detail-right {
-  overflow: auto
-}
-
-.mapped-structure-panel {
-  max-height: 180px;
-  overflow: auto
-}
-
-.position-heading {
-  flex-wrap: wrap
-}
-
-@media(max-width:760px) {
-  .model-sex-toggle {
-    margin-left: auto
-  }
-
-  .position-heading .mapping-badge {
-    margin-left: auto
-  }
-}
 </style>
 <style scoped>
 

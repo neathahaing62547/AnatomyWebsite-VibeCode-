@@ -34,7 +34,7 @@ class AnatomyController extends Controller {
                 'description' => $image->title,
                 'anatomicalView' => $image->view ? ucfirst( $image->view ).' view' : 'Reference image',
                 'view' => $image->view,
-                'imagePath' => asset( $image->image_path ),
+                'imagePath' => '/'.ltrim( $image->image_path, '/' ),
                 'sourceWebsite' => $image->source_website,
                 'sourceUrl' => $image->source_url,
                 'attribution' => $image->attribution ?? $image->source_website,
